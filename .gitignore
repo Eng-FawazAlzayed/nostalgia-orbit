@@ -14,3 +14,4 @@ public/
 **/secrets.local.js
 
 .xtreme.env
+.xtreme-cache.json
