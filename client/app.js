@@ -18,13 +18,12 @@
     crt: 'light', lowperf: P.env.tizen, lang: 'en', names: 'ours', lastCh: null, prevCh: null, favs: [],
     catalogUrl: window.NO_CATALOG_URL || '', jfUrl: '', jfToken: '', embyUrl: '', embyToken: '',
     plexUrl: '', plexToken: '', davUrl: '',
-    // not a secret: the gateway refuses every request without the passphrase
     era: 'live',
-    gatewayUrl: 'https://yhjqxymuujcmbrlocamk.supabase.co/functions/v1/gateway', gatewayKey: '',
     modes: {}, breaks: 'auto', hevc: false, follow: [], seqPos: {}, seqTurn: 0, dog: true
   };
   var cfg = load('settings', {});
   for (var dk in defaults) { if (defaults.hasOwnProperty(dk) && !(dk in cfg)) { cfg[dk] = defaults[dk]; } }
+  if (window.NO_CATALOG_URL) { cfg.catalogUrl = window.NO_CATALOG_URL; }
   window.NOConfig = function () { return cfg; };
   window.NOStore = { load: load, save: save };
   window.NOSetConfig = function (k, v) { cfg[k] = v; saveCfg(); };
@@ -166,7 +165,7 @@
     $('bNextT').textContent = r && r.next ? S.kuwaitClock(r.next.s) : '';
     $('bBar').style.width = r ? Math.min(100, Math.max(1, (now() - r.item.s) / (r.item.e - r.item.s) * 100)) + '%' : '0';
     $('bClock').textContent = S.kuwaitClock(now());
-    $('bSrc').textContent = playingSrc ? ({ ia: 'ARCHIVE', yt: 'YT' }[playingSrc.p] || playingSrc.p.toUpperCase()) + (playingSrc.q ? ' · ' + playingSrc.q + 'p' : '') + (playingSrc.mb ? ' · ' + playingSrc.mb + ' MB' : '') : '';
+    $('bSrc').textContent = playingSrc ? ({ ia: 'ARCHIVE', yt: 'YT', x: 'IPTV' }[playingSrc.p] || playingSrc.p.toUpperCase()) + (playingSrc.q ? ' · ' + playingSrc.q + 'p' : '') + (playingSrc.mb ? ' · ' + playingSrc.mb + ' MB' : '') : '';
     document.querySelector('.now-lbl').textContent = T('now');
     document.querySelector('.next-lbl').textContent = T('next');
   }

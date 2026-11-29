@@ -12,3 +12,5 @@ author.xml
 distributor.xml
 public/
 **/secrets.local.js
+
+.xtreme.env
