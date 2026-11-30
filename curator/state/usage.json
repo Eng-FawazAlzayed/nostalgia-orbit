@@ -21,15 +21,23 @@
    "ai_usd": 0,
    "ai_calls": 0,
    "requests": {}
+  },
+  "2026-11-30": {
+   "youtube_units": 5605,
+   "ai_usd": 0,
+   "ai_calls": 0,
+   "requests": {
+    "archive": 93
+   }
   }
  },
  "months": {
   "2026-11": {
-   "youtube_units": 25226,
+   "youtube_units": 30831,
    "ai_usd": 0,
    "ai_calls": 0,
    "requests": {
-    "archive": 5857
+    "archive": 5950
    }
   }
  }
