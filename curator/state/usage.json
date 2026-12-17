@@ -149,6 +149,14 @@
    "requests": {
     "archive": 177
    }
+  },
+  "2026-12-17": {
+   "youtube_units": 2089,
+   "ai_usd": 0,
+   "ai_calls": 0,
+   "requests": {
+    "archive": 207
+   }
   }
  },
  "months": {
@@ -161,11 +169,11 @@
    }
   },
   "2026-12": {
-   "youtube_units": 47490,
+   "youtube_units": 49579,
    "ai_usd": 0,
    "ai_calls": 0,
    "requests": {
-    "archive": 3917
+    "archive": 4124
    }
   }
  }
