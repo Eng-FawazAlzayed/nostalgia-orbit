@@ -277,6 +277,14 @@
    "requests": {
     "archive": 315
    }
+  },
+  "2027-01-02": {
+   "youtube_units": 5426,
+   "ai_usd": 0,
+   "ai_calls": 0,
+   "requests": {
+    "archive": 394
+   }
   }
  },
  "months": {
@@ -297,11 +305,11 @@
    }
   },
   "2027-01": {
-   "youtube_units": 5714,
+   "youtube_units": 11140,
    "ai_usd": 0,
    "ai_calls": 0,
    "requests": {
-    "archive": 315
+    "archive": 709
    }
   }
  }

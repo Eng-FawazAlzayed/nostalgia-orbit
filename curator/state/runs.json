@@ -2,6 +2,321 @@
  {
   "cmd": "nightly",
   "arg": null,
+  "started": "2027-01-02T15:31:30.509Z",
+  "check": {
+   "checked": 2117,
+   "ok": 2065,
+   "fail": 52
+  },
+  "heal": {
+   "orphans": 447,
+   "replaced": 0,
+   "searches": 20,
+   "at": "2027-01-02T15:34:32.885Z"
+  },
+  "discover": {
+   "added": 592,
+   "rejected": 85049,
+   "unclassified": 148,
+   "seen": 21983,
+   "per_channel": {
+    "gamezone": 58,
+    "internet-2006": 58,
+    "japan-2000": 58,
+    "cartoon-city": 58,
+    "spacetoon-zaman": 23,
+    "kuwait-zaman": 7,
+    "after-school": 23,
+    "toon-orbit-gold": 58,
+    "rebound": 0,
+    "orange-couch": 58,
+    "magic-hour": 58,
+    "zap-kids": 58,
+    "comet": 21,
+    "tokyo-tube": 0,
+    "planet-toon": 0,
+    "power-orbit": 0,
+    "najma-3": 0,
+    "dirati-tv": 0,
+    "masrah-kuwait": 0,
+    "khaleej-stage": 0,
+    "ramadan-nights": 0,
+    "night-owl": 0,
+    "player-2": 24,
+    "byte-shop": 15,
+    "rewind-web": 0,
+    "old-mtv": 15
+   }
+  },
+  "probe": {
+   "probed": 63,
+   "tally": {
+    "h264": 63
+   }
+  },
+  "validation": {
+   "generated": "2027-01-02T15:46:53.389Z",
+   "totals": {
+    "channels": 26,
+    "series": 1995,
+    "episodes": 23000,
+    "sources": 28119
+   },
+   "providers": {
+    "yt": 10069,
+    "ia": 17945,
+    "arabic": 105
+   },
+   "titles": {
+    "arabicOnly": 703,
+    "englishOnly": 1085,
+    "both": 10,
+    "none": 197,
+    "seriesWithYear": 90
+   },
+   "perChannel": {
+    "gamezone": {
+     "name": "GAMING SHOWS",
+     "n": "101",
+     "from": null,
+     "shows": 26,
+     "episodes": 1371,
+     "arabic": 1163
+    },
+    "internet-2006": {
+     "name": "INTERNET 2006",
+     "n": "102",
+     "from": null,
+     "shows": 28,
+     "episodes": 2813,
+     "arabic": 2239
+    },
+    "japan-2000": {
+     "name": "JAPAN 2000",
+     "n": "103",
+     "from": null,
+     "shows": 37,
+     "episodes": 1782,
+     "arabic": 1736
+    },
+    "cartoon-city": {
+     "name": "CARTOONS 2000s",
+     "n": "104",
+     "from": null,
+     "shows": 52,
+     "episodes": 2724,
+     "arabic": 2165
+    },
+    "spacetoon-zaman": {
+     "name": "سبيستون زمان",
+     "n": "105",
+     "from": null,
+     "shows": 372,
+     "episodes": 4696,
+     "arabic": 2616
+    },
+    "kuwait-zaman": {
+     "name": "الكويت زمان",
+     "n": "106",
+     "from": null,
+     "shows": 362,
+     "episodes": 984,
+     "arabic": 71
+    },
+    "after-school": {
+     "name": "TEEN SITCOMS",
+     "n": "107",
+     "from": null,
+     "shows": 42,
+     "episodes": 1854,
+     "arabic": 1087
+    },
+    "random-nostalgia": {
+     "name": "RANDOM NOSTALGIA",
+     "n": "108",
+     "from": null,
+     "shows": 0,
+     "episodes": 0,
+     "arabic": 0
+    },
+    "toon-orbit-gold": {
+     "name": "CARTOON NETWORK",
+     "n": "002",
+     "from": 2000,
+     "shows": 32,
+     "episodes": 1479,
+     "arabic": 1188
+    },
+    "rebound": {
+     "name": "BOOMERANG",
+     "n": "004",
+     "from": 2000,
+     "shows": 100,
+     "episodes": 635,
+     "arabic": 135
+    },
+    "orange-couch": {
+     "name": "NICKELODEON",
+     "n": "006",
+     "from": 2000,
+     "shows": 30,
+     "episodes": 1293,
+     "arabic": 1188
+    },
+    "magic-hour": {
+     "name": "DISNEY CHANNEL",
+     "n": "007",
+     "from": 2000,
+     "shows": 56,
+     "episodes": 1971,
+     "arabic": 1663
+    },
+    "zap-kids": {
+     "name": "JETIX / FOX KIDS",
+     "n": "009",
+     "from": 2004,
+     "shows": 36,
+     "episodes": 1777,
+     "arabic": 176
+    },
+    "comet": {
+     "name": "TOONAMI",
+     "n": "013",
+     "from": 2000,
+     "shows": 102,
+     "episodes": 820,
+     "arabic": 423
+    },
+    "tokyo-tube": {
+     "name": "JAPANESE TV",
+     "n": "016",
+     "from": 2000,
+     "shows": 210,
+     "episodes": 496,
+     "arabic": 2
+    },
+    "planet-toon": {
+     "name": "SPACETOON CLASSIC",
+     "n": "020",
+     "from": 2000,
+     "shows": 144,
+     "episodes": 2639,
+     "arabic": 1554
+    },
+    "power-orbit": {
+     "name": "SPACE POWER",
+     "n": "021",
+     "from": 2008,
+     "shows": 94,
+     "episodes": 323,
+     "arabic": 88
+    },
+    "najma-3": {
+     "name": "MBC3 CLASSIC",
+     "n": "023",
+     "from": 2004,
+     "shows": 123,
+     "episodes": 1727,
+     "arabic": 1030
+    },
+    "dirati-tv": {
+     "name": "KUWAIT TV",
+     "n": "025",
+     "from": 2000,
+     "shows": 83,
+     "episodes": 229,
+     "arabic": 0
+    },
+    "masrah-kuwait": {
+     "name": "KUWAITI PLAYS",
+     "n": "027",
+     "from": 2000,
+     "shows": 98,
+     "episodes": 300,
+     "arabic": 55
+    },
+    "khaleej-stage": {
+     "name": "GULF PLAYS",
+     "n": "028",
+     "from": 2000,
+     "shows": 108,
+     "episodes": 118,
+     "arabic": 0
+    },
+    "ramadan-nights": {
+     "name": "RAMADAN CLASSICS",
+     "n": "029",
+     "from": 2000,
+     "shows": 76,
+     "episodes": 96,
+     "arabic": 0
+    },
+    "player-2": {
+     "name": "G4",
+     "n": "039",
+     "from": 2002,
+     "shows": 254,
+     "episodes": 1492,
+     "arabic": 1156
+    },
+    "rewind-web": {
+     "name": "CLASSIC YOUTUBE",
+     "n": "041",
+     "from": 2000,
+     "shows": 12,
+     "episodes": 193,
+     "arabic": 22
+    },
+    "byte-shop": {
+     "name": "TECHTV",
+     "n": "042",
+     "from": 2000,
+     "shows": 153,
+     "episodes": 1334,
+     "arabic": 1073
+    },
+    "old-mtv": {
+     "name": "MTV CLASSIC",
+     "n": "047",
+     "from": 2000,
+     "shows": 91,
+     "episodes": 919,
+     "arabic": 813
+    }
+   },
+   "eras": {
+    "2000": {
+     "channels": 22,
+     "episodes": 18532,
+     "futureDatedDropped": 4468
+    },
+    "2004": {
+     "channels": 25,
+     "episodes": 20147,
+     "futureDatedDropped": 2853
+    },
+    "2008": {
+     "channels": 26,
+     "episodes": 21179,
+     "futureDatedDropped": 1821
+    },
+    "2010": {
+     "channels": 26,
+     "episodes": 21358,
+     "futureDatedDropped": 1642
+    },
+    "2013": {
+     "channels": 26,
+     "episodes": 21809,
+     "futureDatedDropped": 1191
+    }
+   }
+  },
+  "finished": "2027-01-02T15:46:53.955Z"
+ },
+ {
+  "cmd": "nightly",
+  "arg": null,
   "started": "2027-01-01T16:49:18.494Z",
   "check": {
    "checked": 1388,
@@ -13421,11 +13736,5 @@
   "arg": null,
   "started": "2026-11-28T02:10:30.799Z",
   "finished": "2026-11-28T02:10:30.837Z"
- },
- {
-  "cmd": "build",
-  "arg": null,
-  "started": "2026-11-28T02:07:12.330Z",
-  "finished": "2026-11-28T02:07:12.376Z"
  }
 ]
